@@ -1,0 +1,10 @@
+{
+  "title": "Clean Code Updated",
+  "isbn": "9780132350884-UPDATED",
+  "author": {
+    "id": 1
+  },
+  "category": {
+    "id": 1
+  }
+}

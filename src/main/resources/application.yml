@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: lmsv2
+
+  # Core settings
+  datasource:
+    url: jdbc:postgresql://localhost:5432/lmsv2_db
+    username: postgres
+    password: Manasrah@95.da
+    driver-class-name: org.postgresql.Driver
+
+  # JPA & Hibernate Management
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: create-drop  # Options: none, update, validate, create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+# Server settings
+server:
+  port: 5002

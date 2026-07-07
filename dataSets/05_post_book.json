@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Clean Code",
+    "isbn": "9780132350884",
+    "author": {
+      "id": 1
+    },
+    "category": {
+      "id": 1
+    }
+  },
+  {
+    "title": "Effective Java",
+    "isbn": "9780134685991",
+    "author": {
+      "id": 2
+    },
+    "category": {
+      "id": 1
+    }
+  },
+  {
+    "title": "Refactoring",
+    "isbn": "9780134757599",
+    "author": {
+      "id": 3
+    },
+    "category": {
+      "id": 2
+    }
+  },
+  {
+    "title": "Patterns of Enterprise Application Architecture",
+    "isbn": "9780321127426",
+    "author": {
+      "id": 3
+    },
+    "category": {
+      "id": 2
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "title": "Clean Code Advanced",
+  "isbn": "9780132350884-ADV",
+  "author": {
+    "id": 2
+  },
+  "category": {
+    "id": 2
+  }
+}
